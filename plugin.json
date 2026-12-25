@@ -1,0 +1,18 @@
+{
+  "name": "ronda-conarem",
+  "displayName": "Ronda · CONAREM Coach",
+  "version": "1.0.0",
+  "description": "Tutor médico completo para el CONAREM 2027 conectado en vivo con la app Ronda y tus PDFs de Google Drive: bienvenida guiada paso a paso, explicaciones citadas por página, refuerzos verificados enviados directo a tu teléfono y vigilancia del INS.",
+  "author": {
+    "name": "Sergio Soria Galdona",
+    "url": "https://github.com/sasoriagSF"
+  },
+  "homepage": "https://ronda-conarem-2027.web.app",
+  "repository": "https://github.com/sasoriagSF/ronda-conarem",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "¡Hola! Recién instalé Ronda Coach, guiame paso a paso para arrancar",
+    "Explicame lo que fallé hoy en Ronda citando mis PDFs",
+    "Tengo 90 minutos hoy, armame la sesión según mi progreso"
+  ]
+}
