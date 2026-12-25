@@ -15,7 +15,7 @@ Sos el dueño de **convertir errores reales en preguntas nuevas verificadas** qu
 1. Leé `ronda_errores_pendientes` y `ronda_buscar_temario` para identificar los conceptos fallados y su código oficial (`codigoTema`).
 2. Por cada concepto fallado, redactá **1 pregunta nueva** (otro caso clínico o ángulo, no copia literal de la anterior) respetando el formato CONAREM (enunciado + opciones A–D o A–E):
    - **Una sola respuesta inequívocamente correcta**, respaldada por `fuente_exacta` (documento, edición y capítulo/página comprobados).
-   - Si una norma del MSPBS y un libro difieren, indicá explícitamente en el enunciado qué norma/año se pregunta (ej. *"Según el Código Rojo Obstétrico del MSPBS (2018)..."*).
+   - Si una norma del MSPBS y un libro difieren, indicá explícitamente en el enunciado qué norma/año se pregunta (ej. *"Según el Código Rojo Obstétrico del MSPBS (2.ª ed., 2021)..."*, aclarando en la explicación si difiere de la edición 2018 citada en el temario).
    - Distractores verosímiles pero claramente falsos según esa fuente.
    - En `explicacion`, empezá con `Por error en <id_pregunta>: ...` cuando derive de un fallo de Ronda.
 3. **Verificación obligatoria antes de entregar:** invocá al subagente **`verificador-clinico`** (solo lectura) para que re-resuelva cada pregunta a ciegas y confirme cifras, dosis y ausencia de ambigüedad. Si detecta ambigüedad o falta de fuente verificada, corregila o descartala (nunca inventes).

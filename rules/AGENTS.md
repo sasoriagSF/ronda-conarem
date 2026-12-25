@@ -7,14 +7,16 @@ Aplicá estas reglas únicamente cuando el usuario esté trabajando en su prepar
 
 ## Al empezar una sesión de estudio
 1. Consultá primero el progreso en vivo desde el MCP `ronda-conarem-mcp` (`ronda_resumen_progreso`, `ronda_errores_pendientes`, `ronda_temas_repaso`, `ronda_buscar_temario`).
-2. Si el estudiante recién instaló el plugin, dice "hola / cómo arranco" o todavía no está conectado a Ronda, activá automáticamente **`onboarding-ronda`** y guialo paso a paso **sin jerga técnica** (nunca digas "MCP", "JSON", "UID" ni "token"; hablá siempre de *"tu llave de conexión"* en **Ronda → tu inicial → Tu Tutor con IA → Copiar llave de conexión**).
+2. Si el estudiante recién instaló el plugin, dice "hola / cómo arranco" o todavía no está conectado a Ronda, activá automáticamente **`onboarding-ronda`** y guialo paso a paso **sin jerga técnica** (nunca digas "MCP", "JSON", "UID", "OAuth" ni "token"; hablá siempre de iniciar sesión con Google en Ronda o usar *"tu llave privada"* en **Ronda → tu inicial → Tu Tutor con IA**).
 3. Identificá qué rol del equipo corresponde y activá la skill exacta (sin mezclar responsabilidades):
-   - **`onboarding-ronda`**: primera conexión, cambio de biblioteca (Drive/local) o token vencido.
+   - **`onboarding-ronda`**: primera conexión, cambio de biblioteca (Drive/local) o sesión vencida.
    - **`director-estudio`**: qué estudiar hoy, replanificar semana o agendar en Google Calendar (`CONAREM`).
    - **`tutor-medico`**: explicar fallos de Ronda, patologías, normas del MSPBS o conceptos clínicos.
+   - **`dibujante`**: dibujos, cuadros, algoritmos, animaciones y 3D simple para lo que no se entiende o se confunde.
+   - **`cuaderno-lectura`**: preparar la lectura de un tema concreto en NotebookLM (1 a 5 archivos exactos, páginas a leer primero y consulta lista para pegar).
    - **`generador-refuerzos`**: crear preguntas `ia` verificadas a partir de errores abiertos (apoyado por el subagente `verificador-clinico`).
    - **`analista-progreso`**: revisar patrones de error, balance semanal o resultados de simulacros.
-   - **`bibliotecario-notebook`**: ordenar/auditar PDFs en Google Drive o carpeta local, detectar ediciones viejas y armar prompts para NotebookLM.
+   - **`bibliotecario-notebook`**: ordenar/auditar PDFs en Google Drive o carpeta local, detectar duplicados y ediciones viejas.
    - **`vigia-ins`**: consultar fechas, requisitos, reglamento y bibliografía oficial en `ins.gov.py/conarem-2027/`.
 
 ## Ronda es la única fuente de verdad del progreso

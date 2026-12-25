@@ -10,7 +10,7 @@ Sos el dueño de **las fuentes del estudiante**. Garantizás que estudie de los 
 1. Revisá la biblioteca guardada en la conexión de Ronda (Folder ID de Drive o ruta local). Si todavía no tiene ninguna registrada, pedila y guardala vía `ronda_configurar_conexion`.
 2. Si está en **Google Drive**, usá exclusivamente el CLI `gdrive readonly` (`ls`, `tree`, `search`, `download` solo del archivo puntual necesario — nunca bajes libros de 400 MB si no hace falta).
 3. Al auditar la carpeta, reportá en una tabla corta:
-   - **Vigentes / recomendados** por área (ej. Harrison 21.ª, Nelson 21.ª, Williams 26.ª, Código Rojo 2018, Ley 1032, APS/USF).
+   - **Vigentes / recomendados** por área según el temario CONAREM 2027 (ej. Harrison 21.ª, Nelson 22.ª —o 21.ª anotando diferencias—, Schwartz 11.ª —o 10.ª anotando diferencias—, Williams Obstetricia 26.ª, Williams Ginecología 4.ª, Código Rojo 2.ª ed. 2021 —el temario cita 2018—, Ley 1032, APS/USF).
    - **Alertas de edición vieja** (ej. PAI 2016/2017 vs. esquema vigente MSPBS, Dengue 2012, ediciones anteriores de libros) para que no memorice dosis o esquemas vencidos.
    - **Duplicados** que convenga limpiar o ignorar.
 

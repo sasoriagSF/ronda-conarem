@@ -1,0 +1,381 @@
+{
+ "tipo": "3d",
+ "titulo": "¿Qué tan abajo está la cabeza?",
+ "bajada": "El plano marca el **cero**: la altura de las espinas ciáticas. La línea punteada lleva el nivel de la cabeza a la escala. Arrastrá para girarlo.",
+ "clave": {
+  "t": "De Lee se mide en **centímetros** desde las espinas ciáticas.",
+  "f": "p. 297"
+ },
+ "antes": "**Dibujá una línea de −3 a +2 y marcá dónde van las espinas.** Después avanzá y compará. Es un esquema de alturas: la esfera representa la cabeza y no muestra la forma real de la pelvis.",
+ "giro": 0.18,
+ "altura": 0.16,
+ "zoom": 70,
+ "objetos": [
+  {
+   "id": "cabeza",
+   "forma": "esfera",
+   "c": [
+    0,
+    2.45,
+    0
+   ],
+   "r": 2,
+   "color": "ambar"
+  },
+  {
+   "id": "cero",
+   "forma": "plano",
+   "c": [
+    0.6,
+    -2.55,
+    0
+   ],
+   "w": 9.4,
+   "h": 5,
+   "color": "teal",
+   "op": 0.3
+  },
+  {
+   "id": "ei",
+   "forma": "esfera",
+   "c": [
+    -3.3,
+    -2.55,
+    0
+   ],
+   "r": 0.26,
+   "color": "rojo",
+   "texto": "Espina",
+   "pt": [
+    -3.2009999999999996,
+    -3.3,
+    0
+   ]
+  },
+  {
+   "id": "ed",
+   "forma": "esfera",
+   "c": [
+    3.3,
+    -2.55,
+    0
+   ],
+   "r": 0.26,
+   "color": "rojo",
+   "texto": "Espina",
+   "pt": [
+    3.2009999999999996,
+    -3.3,
+    0
+   ]
+  },
+  {
+   "id": "nivel",
+   "forma": "linea",
+   "a": [
+    0,
+    0.45,
+    0
+   ],
+   "b": [
+    5,
+    0.45,
+    0
+   ],
+   "color": "ambar",
+   "g": 5,
+   "trazos": [
+    14,
+    12
+   ]
+  },
+  {
+   "id": "eje",
+   "forma": "linea",
+   "a": [
+    5,
+    0.45,
+    0
+   ],
+   "b": [
+    5,
+    -4.55,
+    0
+   ],
+   "color": "gris",
+   "g": 4
+  },
+  {
+   "id": "m-3",
+   "forma": "linea",
+   "a": [
+    4.8,
+    0.45,
+    0
+   ],
+   "b": [
+    5.2,
+    0.45,
+    0
+   ],
+   "color": "gris",
+   "g": 5,
+   "texto": "−3",
+   "pt": [
+    5.8,
+    0.45,
+    0
+   ]
+  },
+  {
+   "id": "m-2",
+   "forma": "linea",
+   "a": [
+    4.8,
+    -0.55,
+    0
+   ],
+   "b": [
+    5.2,
+    -0.55,
+    0
+   ],
+   "color": "gris",
+   "g": 5,
+   "texto": "−2",
+   "pt": [
+    5.8,
+    -0.55,
+    0
+   ]
+  },
+  {
+   "id": "m-1",
+   "forma": "linea",
+   "a": [
+    4.8,
+    -1.55,
+    0
+   ],
+   "b": [
+    5.2,
+    -1.55,
+    0
+   ],
+   "color": "gris",
+   "g": 5,
+   "texto": "−1",
+   "pt": [
+    5.8,
+    -1.55,
+    0
+   ]
+  },
+  {
+   "id": "m0",
+   "forma": "linea",
+   "a": [
+    4.8,
+    -2.55,
+    0
+   ],
+   "b": [
+    5.2,
+    -2.55,
+    0
+   ],
+   "color": "gris",
+   "g": 5,
+   "texto": "0",
+   "pt": [
+    5.8,
+    -2.55,
+    0
+   ]
+  },
+  {
+   "id": "m1",
+   "forma": "linea",
+   "a": [
+    4.8,
+    -3.55,
+    0
+   ],
+   "b": [
+    5.2,
+    -3.55,
+    0
+   ],
+   "color": "gris",
+   "g": 5,
+   "texto": "+1",
+   "pt": [
+    5.8,
+    -3.55,
+    0
+   ]
+  },
+  {
+   "id": "m2",
+   "forma": "linea",
+   "a": [
+    4.8,
+    -4.55,
+    0
+   ],
+   "b": [
+    5.2,
+    -4.55,
+    0
+   ],
+   "color": "gris",
+   "g": 5,
+   "texto": "+2",
+   "pt": [
+    5.8,
+    -4.55,
+    0
+   ]
+  }
+ ],
+ "pasos": [
+  {
+   "t": "De Lee −3",
+   "pista": "¿Qué plano de Hodge es? ¿Cuántos puntos suma?",
+   "items": [
+    {
+     "t": "**Hodge:** móvil o I",
+     "f": "p. 297"
+    },
+    {
+     "t": "**Bishop:** 0 puntos",
+     "f": "p. 297"
+    }
+   ]
+  },
+  {
+   "t": "De Lee −2",
+   "pista": "¿Qué plano de Hodge es? ¿Cuántos puntos suma?",
+   "items": [
+    {
+     "t": "**Hodge:** II",
+     "f": "p. 297"
+    },
+    {
+     "t": "**Bishop:** 1 punto",
+     "f": "p. 297"
+    }
+   ],
+   "cambia": {
+    "cabeza": {
+     "c": [
+      0,
+      1.45,
+      0
+     ]
+    },
+    "nivel": {
+     "a": [
+      0,
+      -0.55,
+      0
+     ],
+     "b": [
+      5,
+      -0.55,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "t": "De Lee 0",
+   "pista": "Llegó a las espinas. ¿Hodge? ¿Puntos?",
+   "items": [
+    {
+     "t": "**Hodge:** III. La tabla pone juntos −1 y 0",
+     "f": "p. 297"
+    },
+    {
+     "t": "**Bishop:** 2 puntos",
+     "f": "p. 297"
+    }
+   ],
+   "cambia": {
+    "cabeza": {
+     "c": [
+      0,
+      -0.55,
+      0
+     ]
+    },
+    "nivel": {
+     "a": [
+      0,
+      -2.55,
+      0
+     ],
+     "b": [
+      5,
+      -2.55,
+      0
+     ]
+    }
+   }
+  },
+  {
+   "t": "De Lee +2",
+   "pista": "Pasó las espinas. ¿Hodge? ¿Puntos?",
+   "items": [
+    {
+     "t": "**Hodge:** IV. La tabla pone juntos +1 y +2",
+     "f": "p. 297"
+    },
+    {
+     "t": "**Bishop:** 3 puntos",
+     "f": "p. 297"
+    }
+   ],
+   "cambia": {
+    "cabeza": {
+     "c": [
+      0,
+      -2.55,
+      0
+     ]
+    },
+    "nivel": {
+     "a": [
+      0,
+      -4.55,
+      0
+     ],
+     "b": [
+      5,
+      -4.55,
+      0
+     ]
+    }
+   }
+  }
+ ],
+ "preguntas": [
+  {
+   "t": "Caso inventado. La presentación está 1 cm por encima de las espinas ciáticas. ¿Qué le corresponde?",
+   "opciones": [
+    "De Lee +1, Hodge IV",
+    "De Lee −1, Hodge III",
+    "De Lee −1, Hodge I",
+    "De Lee 0, Hodge II"
+   ],
+   "correcta": 1,
+   "explica": "Por encima de las espinas es negativo, y −1 comparte lugar con 0 en Hodge III.",
+   "pista": "Arriba de las espinas, ¿el signo es más o menos?",
+   "f": "p. 297"
+  }
+ ],
+ "figura": "«Estaciones de De Lee» y «Plano de Hodge», al pie de la p. 297. Ahí está la pelvis real.",
+ "fuentes": [
+  "MSPBS, Manual Nacional de Normas de Atención de las Principales Patologías Obstétricas, 2018, apartado 4"
+ ]
+}

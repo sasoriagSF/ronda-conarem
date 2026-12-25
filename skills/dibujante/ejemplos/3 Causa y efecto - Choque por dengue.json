@@ -1,0 +1,106 @@
+{
+ "tipo": "causa",
+ "titulo": "Cómo el dengue llega al choque",
+ "bajada": "El problema no es solo perder sangre: el **plasma se escapa** de los vasos.",
+ "clave": {
+  "t": "**Aviso temprano:** presión de pulso de 20 mmHg o menos.",
+  "f": "p. 9 (PDF 12)"
+ },
+ "cadena": [
+  {
+   "t": "Los capilares se vuelven más permeables",
+   "pista": "¿Cuándo suele pasar?",
+   "items": [
+    {
+     "t": "Suele coincidir con la caída de la fiebre, entre los días 3 y 7",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "Antes suelen caer rápido los leucocitos y las plaquetas",
+     "f": "p. 9 (PDF 12)"
+    }
+   ]
+  },
+  {
+   "porque": "El plasma sale del vaso",
+   "t": "Escape de plasma",
+   "pista": "¿Qué cambia en la sangre? ¿Dónde aparece el líquido?",
+   "items": [
+    {
+     "t": "**Hematocrito:** sube progresivamente",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "**Líquido afuera:** derrame pleural, ascitis, edema de la vesícula",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "**Presión de pulso:** baja",
+     "f": "p. 9 (PDF 12)"
+    }
+   ]
+  },
+  {
+   "porque": "Si el escape es masivo o se demora el tratamiento",
+   "t": "Choque",
+   "pista": "¿Cómo la encontrás al examinarla?",
+   "items": [
+    {
+     "t": "Pulso rápido y débil",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "Extremidades frías y llenado capilar lento",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "Respiración rápida y dificultosa",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "La **hipotensión** suele asociarse con choque prolongado",
+     "f": "p. 9 (PDF 12)"
+    }
+   ]
+  },
+  {
+   "porque": "A los tejidos les llega poca sangre",
+   "t": "Daño de órganos",
+   "pista": "¿Cómo termina si no se frena?",
+   "items": [
+    {
+     "t": "Acidosis metabólica",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "CID con hemorragias masivas",
+     "f": "p. 9 (PDF 12)"
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "t": "Caso inventado. Quinto día de dengue, ya sin fiebre. Presión 100/82, manos frías y hematocrito en aumento. ¿Qué explica el cuadro?",
+   "opciones": [
+    "Escape de plasma",
+    "Recuperación normal",
+    "Deshidratación solo por fiebre",
+    "Reabsorción de líquidos"
+   ],
+   "correcta": 0,
+   "explica": "La presión de pulso es 18, el hematocrito sube y hay mala perfusión: ya cumple criterio de choque aunque la sistólica sea 100.",
+   "pista": "Restá la sistólica y la diastólica.",
+   "f": "p. 9 (PDF 12)"
+  }
+ ],
+ "diferencias": [
+  {
+   "t": "**No todo dengue grave pasa por acá.** Puede haber hepatitis, encefalitis o miocarditis sin escape de plasma.",
+   "f": "p. 9 (PDF 12)"
+  }
+ ],
+ "fuentes": [
+  "MSPBS, Dengue: Guía de Manejo Clínico, 2024"
+ ]
+}

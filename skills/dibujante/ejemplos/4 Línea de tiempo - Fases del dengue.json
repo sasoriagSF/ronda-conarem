@@ -1,0 +1,100 @@
+{
+ "tipo": "tiempo",
+ "titulo": "Dengue: qué vigilar en cada fase",
+ "bajada": "Que baje la fiebre no siempre es buena noticia: ahí puede empezar la fase crítica.",
+ "hitos": [
+  {
+   "cuando": "Dura de 2 a 7 días",
+   "f": "p. 8 (PDF 11)",
+   "t": "Fase febril",
+   "pista": "¿Qué problema esperás? ¿Qué anotás sí o sí?",
+   "items": [
+    {
+     "t": "**Problema:** deshidratación",
+     "f": "p. 10 (PDF 13)"
+    },
+    {
+     "t": "Anotar con precisión cuándo empezó la fiebre",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "Buscar signos de alarma",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "No dar antipiréticos a horario: pueden ocultar el inicio de la fase crítica",
+     "f": "p. 9 (PDF 12)"
+    }
+   ]
+  },
+  {
+   "cuando": "Empieza entre los días 3 y 7; el escape dura 24 a 48 horas",
+   "f": "p. 9 (PDF 12)",
+   "t": "Fase crítica",
+   "pista": "¿Qué sube, qué baja y qué se puede complicar?",
+   "items": [
+    {
+     "t": "**Problema:** choque, hemorragias graves, compromiso de órganos",
+     "f": "p. 10 (PDF 13)"
+    },
+    {
+     "t": "**Sube** el hematocrito",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "**Bajan** la fiebre, los leucocitos y las plaquetas",
+     "f": "p. 9 (PDF 12)"
+    }
+   ]
+  },
+  {
+   "cuando": "Las 48 a 72 horas siguientes",
+   "f": "p. 10 (PDF 13)",
+   "t": "Fase de recuperación",
+   "pista": "¿Cuál es ahora el riesgo con los sueros?",
+   "items": [
+    {
+     "t": "**Problema:** hipervolemia si recibió demasiado líquido",
+     "f": "p. 10 (PDF 13)"
+    },
+    {
+     "t": "Vuelve el apetito y aumenta la diuresis",
+     "f": "p. 10 (PDF 13)"
+    },
+    {
+     "t": "Suben los leucocitos y después las plaquetas",
+     "f": "p. 10 (PDF 13)"
+    },
+    {
+     "t": "Puede aparecer el exantema de «islas blancas en un mar rojo»",
+     "f": "p. 10 (PDF 13)"
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "t": "Caso inventado. Un paciente ya pasó la fase crítica y siguió con mucho suero. Ahora le falta el aire. ¿Qué pensás primero?",
+   "opciones": [
+    "Deshidratación",
+    "Sobrecarga por reabsorción de líquidos",
+    "Nuevo escape de plasma",
+    "Inicio de la fase febril"
+   ],
+   "correcta": 1,
+   "explica": "El líquido que había salido vuelve a los vasos. Si además recibió de más, puede haber edema pulmonar.",
+   "pista": "¿A dónde vuelve ahora el líquido que se había escapado?",
+   "f": "p. 10 (PDF 13)"
+  }
+ ],
+ "diferencias": [
+  {
+   "t": "**Cuándo empieza la fase crítica.** El texto dice entre los días 3 y 7 (p. 9); el gráfico la dibuja del 4 al 6 (p. 8).",
+   "f": "p. 8 y 9 (PDF 11 y 12)"
+  }
+ ],
+ "figura": "Figura 1, «Fases de la enfermedad», p. 8 (PDF 11).",
+ "fuentes": [
+  "MSPBS, Dengue: Guía de Manejo Clínico, 2024"
+ ]
+}

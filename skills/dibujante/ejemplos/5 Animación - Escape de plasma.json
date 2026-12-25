@@ -1,0 +1,219 @@
+{
+ "tipo": "pasos",
+ "titulo": "Por qué sube el hematocrito en el dengue",
+ "bajada": "Mirá los puntos rojos: **siempre son los mismos**. Lo que cambia es el líquido.",
+ "antes": "**Dibujá primero un vaso con glóbulos y plasma.** Pensá qué pasa si se escapa el líquido. Después avanzá.",
+ "ancho": 360,
+ "alto": 230,
+ "objetos": [
+  {
+   "id": "vaso",
+   "forma": "caja",
+   "x": 0,
+   "y": 42,
+   "w": 360,
+   "h": 92,
+   "rx": 0,
+   "color": "teal",
+   "op": 0.14
+  },
+  {
+   "id": "arriba",
+   "forma": "linea",
+   "a": [
+    0,
+    42
+   ],
+   "b": [
+    360,
+    42
+   ],
+   "g": 5,
+   "color": "teal"
+  },
+  {
+   "id": "abajo",
+   "forma": "linea",
+   "a": [
+    0,
+    134
+   ],
+   "b": [
+    360,
+    134
+   ],
+   "g": 5,
+   "color": "teal"
+  },
+  {
+   "id": "queda",
+   "forma": "nube",
+   "n": 14,
+   "zona": [
+    8,
+    50,
+    344,
+    76
+   ],
+   "r": 4,
+   "color": "azul",
+   "fase": 0.3
+  },
+  {
+   "id": "sale",
+   "forma": "nube",
+   "n": 26,
+   "zona": [
+    8,
+    50,
+    344,
+    76
+   ],
+   "r": 4,
+   "color": "azul"
+  },
+  {
+   "id": "globulos",
+   "forma": "nube",
+   "n": 14,
+   "zona": [
+    14,
+    54,
+    332,
+    68
+   ],
+   "r": 9,
+   "ry": 6,
+   "color": "rojo",
+   "fase": 0.75
+  },
+  {
+   "id": "t1",
+   "forma": "texto",
+   "x": 12,
+   "y": 28,
+   "texto": "Dentro del vaso",
+   "ancla": "start"
+  },
+  {
+   "id": "t2",
+   "forma": "texto",
+   "x": 12,
+   "y": 220,
+   "texto": "Fuera del vaso",
+   "ancla": "start"
+  }
+ ],
+ "pasos": [
+  {
+   "t": "Fase febril",
+   "pista": "¿Dónde está el plasma?",
+   "items": [
+    {
+     "t": "El problema principal es la deshidratación",
+     "f": "p. 10 (PDF 13)"
+    }
+   ]
+  },
+  {
+   "t": "Empieza el escape",
+   "pista": "¿Qué le pasó a la pared? ¿A dónde va el líquido?",
+   "items": [
+    {
+     "t": "Aumenta la permeabilidad capilar y sale plasma",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "El escape dura unas 24 a 48 horas",
+     "f": "p. 9 (PDF 12)"
+    }
+   ],
+   "cambia": {
+    "abajo": {
+     "trazos": "26 12"
+    },
+    "sale": {
+     "zona": [
+      8,
+      92,
+      344,
+      108
+     ]
+    }
+   }
+  },
+  {
+   "t": "El hematocrito sube",
+   "pista": "¿Hay más glóbulos rojos que antes?",
+   "items": [
+    {
+     "t": "No aumentan los glóbulos: hay menos plasma. El aumento del hematocrito **refleja cuánto se escapó**",
+     "f": "p. 9 (PDF 12)"
+    },
+    {
+     "t": "También sirve de guía para reponer líquidos",
+     "f": "p. 9 (PDF 12)"
+    }
+   ],
+   "cambia": {
+    "sale": {
+     "zona": [
+      8,
+      146,
+      344,
+      54
+     ]
+    }
+   }
+  },
+  {
+   "t": "Recuperación",
+   "pista": "¿Qué riesgo hay si seguís con mucho suero?",
+   "items": [
+    {
+     "t": "El líquido se reabsorbe en las 48 a 72 horas siguientes",
+     "f": "p. 10 (PDF 13)"
+    },
+    {
+     "t": "El hematocrito se estabiliza o baja",
+     "f": "p. 10 (PDF 13)"
+    },
+    {
+     "t": "Si recibió demasiado líquido: edema pulmonar o falla cardíaca",
+     "f": "p. 10 (PDF 13)"
+    }
+   ],
+   "cambia": {
+    "abajo": {
+     "trazos": "none"
+    },
+    "sale": {
+     "zona": [
+      8,
+      50,
+      344,
+      76
+     ]
+    }
+   }
+  }
+ ],
+ "preguntas": [
+  {
+   "t": "Caso inventado. En la fase crítica el hematocrito pasa de 40 a 48 %. ¿Qué lo explica mejor?",
+   "opciones": [
+    "Se fabricaron glóbulos rojos",
+    "Salió plasma del vaso",
+    "Se reabsorbió líquido",
+    "Empezó un sangrado masivo"
+   ],
+   "correcta": 1,
+   "explica": "Hay menos plasma para los mismos glóbulos. Con un sangrado masivo, el hematocrito caería.",
+   "pista": "Volvé al paso 3 y contá los puntos rojos.",
+   "f": "p. 9 (PDF 12)"
+  }
+ ],
+ "fuentes": [
+  "MSPBS, Dengue: Guía de Manejo Clínico, 2024"
+ ]
+}

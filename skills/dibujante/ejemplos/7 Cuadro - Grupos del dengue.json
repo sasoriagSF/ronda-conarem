@@ -1,0 +1,285 @@
+{
+ "tipo": "cuadro",
+ "titulo": "Dengue: ¿casa, internación o urgencia?",
+ "bajada": "La trampa está en el grupo B, que son dos. Para cada columna, tres preguntas: **¿quién es?, ¿a dónde va?, ¿qué líquido recibe?**",
+ "clave": {
+  "t": "**Que falte el laboratorio no debe retrasar la hidratación** en el B2.",
+  "f": "p. 19 (PDF 38)"
+ },
+ "antes": "**Copiá el cuadro vacío en papel y completalo.** Después tocá cada casillero para comparar.",
+ "columnas": [
+  {
+   "t": "A"
+  },
+  {
+   "t": "B1"
+  },
+  {
+   "t": "B2"
+  },
+  {
+   "t": "C"
+  }
+ ],
+ "grupos": [
+  {
+   "t": "¿Quién es?",
+   "filas": [
+    {
+     "t": "Signos de alarma",
+     "celdas": [
+      {
+       "t": "**No**",
+       "f": "p. 14 (PDF 33)"
+      },
+      {
+       "t": "**No**",
+       "f": "p. 17 (PDF 36)"
+      },
+      {
+       "t": "**Sí**",
+       "f": "p. 19 (PDF 38)"
+      },
+      {
+       "t": "Casi siempre los hubo **antes**",
+       "f": "p. 4 (PDF 23)"
+      }
+     ]
+    },
+    {
+     "t": "Qué lo define",
+     "celdas": [
+      {
+       "t": "Sin otra enfermedad ni riesgo social",
+       "f": "p. 14 (PDF 33)"
+      },
+      {
+       "t": "**Otra enfermedad, condición especial o riesgo social**",
+       "f": "p. 17 (PDF 36)"
+      },
+      {
+       "t": "**Alarma**; la guía suma signos iniciales de choque compensado",
+       "f": "p. 19 (PDF 38)",
+       "ojo": true
+      },
+      {
+       "t": "**Choque**, falta de aire por líquido acumulado, sangrado profuso o daño grave de órganos",
+       "f": "p. 4 (PDF 23)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "¿A dónde va?",
+   "filas": [
+    {
+     "t": "Destino",
+     "celdas": [
+      {
+       "t": "**Casa**, con control diario",
+       "f": "p. 14 (PDF 33)"
+      },
+      {
+       "t": "**Se interna** en sala de observación",
+       "f": "p. 17 (PDF 36)",
+       "ojo": true
+      },
+      {
+       "t": "**Se interna** en hospital regional o de referencia",
+       "f": "p. 19 (PDF 38)"
+      },
+      {
+       "t": "**Se interna** en hospital con UTI",
+       "f": "p. 24 (PDF 43)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "¿Cuándo empieza?",
+   "filas": [
+    {
+     "t": "Primer líquido",
+     "celdas": [
+      {
+       "t": "Ya en la **sala de espera**, por boca",
+       "f": "p. 15 (PDF 34)"
+      },
+      {
+       "t": "Ya en la **sala de espera**, por boca",
+       "f": "p. 15 (PDF 34)"
+      },
+      {
+       "t": "**Donde consulta**, antes del traslado",
+       "f": "p. 19 (PDF 38)"
+      },
+      {
+       "t": "**Donde consulta**, antes del traslado",
+       "f": "p. 24 (PDF 43)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "¿Qué líquido va?",
+   "filas": [
+    {
+     "t": "Vía de entrada",
+     "celdas": [
+      {
+       "t": "**Oral**",
+       "f": "p. 15 (PDF 34)"
+      },
+      {
+       "t": "**Oral**, supervisada",
+       "f": "p. 17 (PDF 36)"
+      },
+      {
+       "t": "**Venosa**",
+       "f": "p. 20 (PDF 39)"
+      },
+      {
+       "t": "**Venosa**",
+       "f": "p. 23 (PDF 42)"
+      }
+     ]
+    },
+    {
+     "t": "Cuál",
+     "celdas": [
+      {
+       "t": "Un tercio de suero oral y dos tercios de líquidos caseros",
+       "f": "p. 15 (PDF 34)"
+      },
+      {
+       "t": "Igual que A",
+       "f": "p. 17 (PDF 36)"
+      },
+      {
+       "t": "**Ringer lactato**; si no hay, salina al 0,9 %",
+       "f": "p. 20 (PDF 39)"
+      },
+      {
+       "t": "**Ringer lactato** o salina al 0,9 %",
+       "f": "p. 23 (PDF 42)"
+      }
+     ]
+    },
+    {
+     "t": "Cuánto, al empezar",
+     "celdas": [
+      {
+       "t": "Adulto: **80 ml/kg por día**",
+       "f": "p. 15 (PDF 34)"
+      },
+      {
+       "t": "Igual que A",
+       "f": "p. 17 (PDF 36)"
+      },
+      {
+       "t": "**10 ml/kg en 1 hora**",
+       "f": "p. 20 (PDF 39)"
+      },
+      {
+       "t": "**20 ml/kg en 15 a 30 minutos**",
+       "f": "p. 23 (PDF 42)",
+       "ojo": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "t": "¿Y si no va bien?",
+   "filas": [
+    {
+     "t": "Qué cambia",
+     "celdas": [
+      {
+       "t": "Aparece alarma: **vuelve urgente** al hospital",
+       "f": "p. 14 (PDF 33)"
+      },
+      {
+       "t": "No tolera o bebe poco: **vía venosa, a mantenimiento**. Aparece alarma: **pasa a B2**",
+       "f": "p. 18 (PDF 37)"
+      },
+      {
+       "t": "Repetir, hasta **3 cargas** en total. Si no mejora: **pasa a C**",
+       "f": "p. 20 (PDF 39)"
+      },
+      {
+       "t": "Repetir, hasta **3 cargas** en total. Si no mejora: **hematocrito** de control",
+       "f": "p. 23 (PDF 42)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "t": "Caso inventado. 45 años, diabetes. Fiebre, cefalea y mialgias desde hace dos días. Sin signos de alarma. Bebe bien. ¿Qué corresponde?",
+   "opciones": [
+    "Casa y líquidos orales",
+    "Observación y líquidos orales",
+    "Internación y 10 ml/kg en 1 hora",
+    "Internación y 20 ml/kg en 15 a 30 minutos"
+   ],
+   "correcta": 1,
+   "explica": "Es B1: la diabetes lo saca del grupo A, pero sin alarma y tomando bien no necesita vía venosa.",
+   "pista": "No tiene alarma. ¿Tiene algo que lo saque del grupo A?",
+   "f": "p. 17 (PDF 36)"
+  },
+  {
+   "t": "Caso inventado. 30 años, sano. Le bajó la fiebre y tiene dolor abdominal intenso y sostenido. Presión, pulso y llenado capilar normales. ¿Cuál es la primera carga?",
+   "opciones": [
+    "20 ml/kg en 15 a 30 minutos",
+    "80 ml/kg por día, por boca",
+    "10 ml/kg en 1 hora",
+    "Ninguna hasta tener el hematocrito"
+   ],
+   "correcta": 2,
+   "explica": "Es B2: tiene un signo de alarma y no está en choque. La carga no espera al laboratorio.",
+   "pista": "¿Ese dolor es un signo de alarma? ¿Hay choque?",
+   "f": "p. 4, 7, 19 y 20 (PDF 23, 26, 38 y 39)"
+  },
+  {
+   "t": "Caso inventado. 30 años, sin otra enfermedad. Quinto día de dengue: hipotensión, manos frías y húmedas, pulso muy débil. ¿Qué hacés primero?",
+   "opciones": [
+    "20 ml/kg en 15 a 30 minutos, ahí mismo",
+    "Trasladar y empezar el suero al llegar a la UTI",
+    "10 ml/kg en 1 hora",
+    "Pasar mantenimiento y repetir el hematocrito"
+   ],
+   "correcta": 0,
+   "explica": "Es C: está en choque. La carga empieza en el lugar de la primera atención y después se refiere.",
+   "pista": "Mirá la presión. ¿Puede esperar al traslado?",
+   "f": "p. 22 a 24 (PDF 41 a 43)"
+  }
+ ],
+ "diferencias": [
+  {
+   "t": "**Primera carga del grupo C.** El algoritmo general indica 20 ml/kg. El anexo de embarazo indica 10 ml/kg, también en 15 a 30 minutos.",
+   "f": "p. 23 y 47 (PDF 42 y 66)"
+  },
+  {
+   "t": "**Choque compensado: ¿B2 o C?** La guía lo maneja como B2, pero también pone el choque en el grupo C y ahí lo incluye en su tabla.",
+   "f": "p. 4, 19, 20 y 22 (PDF 23, 38, 39 y 41)"
+  },
+  {
+   "t": "**¿Todo B1 se interna?** El texto indica hospitalizar en observación. El algoritmo de adultos dice «posible remisión».",
+   "f": "p. 17 y 7 (PDF 36 y 26)"
+  },
+  {
+   "t": "**Edad que lleva al grupo B.** La misma página dice mayores de 60 y, más abajo, mayores de 65.",
+   "f": "p. 17 (PDF 36)"
+  }
+ ],
+ "figura": "algoritmos 4 y 5, que muestran cómo se baja el goteo cuando mejora. p. 20 y 23 (PDF 39 y 42).",
+ "fuentes": [
+  "MSPBS, Dengue: Guía de Manejo Clínico, 2024 (guía nacional de apoyo; la bibliografía oficial de Medicina Interna es Harrison, 21.ª ed., que no se consultó para este dibujo)"
+ ]
+}

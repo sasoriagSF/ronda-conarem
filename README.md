@@ -11,9 +11,11 @@ Tu tutor personal para preparar el examen de residencias médicas **CONAREM 2027
 * **Te guía desde el primer minuto (`onboarding-ronda`):** conecta tu cuenta de Ronda y tu carpeta de PDFs en menos de 1 minuto, sin repetir preguntas.
 * **Organiza tu día y tu semana (`director-estudio`):** arma tu bloque de estudio según el tiempo real que tengas hoy, prioriza repasos vencidos y cuida tu calendario `CONAREM`.
 * **Explica tus fallos citando página real (`tutor-medico`):** lee directo lo que fallaste en Ronda (sin que copies nada) y contrasta las normas del MSPBS contra tus libros base (*Harrison, Nelson, Schwartz, Williams*).
+* **Convierte temas difíciles en dibujos interactivos (`dibujante`):** algoritmos, cuadros comparativos, causa-efecto, líneas de tiempo, animaciones y 3D simple con página verificada y comprobación activa.
+* **Prepara tu lectura en NotebookLM (`cuaderno-lectura`):** elige los 1 a 5 archivos exactos y las páginas prioritarias de tu biblioteca según tus errores de Ronda.
 * **Crea refuerzos verificados directo a tu teléfono (`generador-refuerzos` + `verificador-clinico`):** convierte tus errores en preguntas nuevas revisadas por un auditor independiente y las manda a tu app Ronda para practicar otro día.
 * **Detecta en qué estás fallando (`analista-progreso`):** agrupa tus errores por motivo (base, confusión, lectura, norma o duda) y compara tu avance contra tu meta de puntaje (`90/140`).
-* **Ordena tus PDFs y prepara NotebookLM (`bibliotecario-notebook`):** revisa tu Drive o carpeta local, detecta duplicados y ediciones viejas (como esquemas vencidos de vacunas o protocolos viejos) y arma prompts listos para NotebookLM.
+* **Ordena tus PDFs (`bibliotecario-notebook`):** revisa tu Drive o carpeta local y detecta duplicados y ediciones viejas frente al temario CONAREM 2027.
 * **Vigila novedades oficiales (`vigia-ins`):** revisa `https://ins.gov.py/conarem-2027/` por cambios en fechas, reglamento, requisitos y bibliografía.
 
 ---
@@ -21,7 +23,7 @@ Tu tutor personal para preparar el examen de residencias médicas **CONAREM 2027
 ## Cómo empezar (en menos de 1 minuto)
 1. Abrí **Antigravity** y escribí:
    > *"¡Hola! Recién instalé Ronda Coach, guiame paso a paso para arrancar"*
-2. En **[Ronda](https://ronda-conarem-2027.web.app)** tocá tu inicial arriba a la derecha → **Tu Tutor con IA** → **Copiar llave de conexión** y pegala en el chat.
+2. Cuando Antigravity te pida conectar con Ronda, tocá **Iniciar sesión con Google** y autorizá la conexión *(OAuth 2.1 nativo; si tu app no lo muestra, podés copiar tu llave privada desde Ronda → Tu Tutor con IA y anularla cuando quieras)*.
 3. Indicá dónde guardás tus libros y normas (link de tu carpeta en **Google Drive** o carpeta local). Tus PDFs son privados y nunca se suben a Ronda.
 
 ---

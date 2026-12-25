@@ -1,0 +1,117 @@
+{
+ "tipo": "algoritmo",
+ "titulo": "¿Madurar, conducir o esperar?",
+ "bajada": "Qué hacer cuando la fase latente del parto se prolonga, según el índice de Bishop.",
+ "clave": {
+  "t": "**No romper las membranas** en esta fase.",
+  "f": "p. 186"
+ },
+ "nodos": [
+  {
+   "t": "Primero, descartar",
+   "pista": "¿Qué revisás antes de pensar en inducir?",
+   "items": [
+    {
+     "t": "Contraindicaciones para inducir el trabajo de parto",
+     "f": "p. 186"
+    }
+   ]
+  },
+  {
+   "t": "Calcular el Bishop",
+   "pista": "Son cinco parámetros. ¿Cuáles?",
+   "items": [
+    {
+     "t": "Dilatación, borramiento, posición, consistencia y altura de la presentación",
+     "f": "p. 297"
+    }
+   ]
+  },
+  {
+   "decision": "¿Cuánto dio?",
+   "ramas": [
+    {
+     "si": "Menos de 6",
+     "pista": "¿Cómo está el cuello? ¿Qué necesita?",
+     "items": [
+      {
+       "t": "Cuello desfavorable",
+       "f": "p. 297"
+      },
+      {
+       "t": "**Maduración cervical**",
+       "f": "p. 186"
+      }
+     ]
+    },
+    {
+     "si": "Más de 6",
+     "pista": "¿Cómo está el cuello? ¿Qué mirás ahora?",
+     "items": [
+      {
+       "t": "Cuello favorable",
+       "f": "p. 297"
+      },
+      {
+       "t": "Mirar la **actividad uterina**",
+       "f": "p. 186"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "decision": "Con más de 6, ¿cuántas contracciones en 10 minutos?",
+   "ramas": [
+    {
+     "si": "Menos de 3",
+     "pista": "¿Qué hacés?",
+     "items": [
+      {
+       "t": "**Conducción**",
+       "f": "p. 186"
+      }
+     ]
+    },
+    {
+     "si": "Más de 3",
+     "pista": "¿Qué hacés?",
+     "items": [
+      {
+       "t": "**Evolución espontánea** del trabajo de parto",
+       "f": "p. 186"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "t": "Caso inventado. Fase latente prolongada, sin contraindicaciones. Bishop de 8 y dos contracciones en 10 minutos. ¿Qué corresponde?",
+   "opciones": [
+    "Maduración cervical",
+    "Conducción",
+    "Evolución espontánea",
+    "Romper las membranas"
+   ],
+   "correcta": 1,
+   "explica": "El cuello es favorable, pero la actividad uterina es insuficiente.",
+   "pista": "El cuello ya está favorable. ¿Qué falta?",
+   "f": "p. 186"
+  }
+ ],
+ "diferencias": [
+  {
+   "t": "**Bishop de 6 justo.** La página 297 lo llama desfavorable. La 186 solo indica madurar con menos de 6.",
+   "f": "p. 186 y 297"
+  },
+  {
+   "t": "**Tres contracciones justas en 10 minutos.** La guía da la conducta para menos de 3 y para más de 3, no para 3.",
+   "f": "p. 186"
+  }
+ ],
+ "fuentes": [
+  "MSPBS, Manual Nacional de Normas de Atención de las Principales Patologías Obstétricas, 2018"
+ ]
+}

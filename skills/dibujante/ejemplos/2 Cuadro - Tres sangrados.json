@@ -1,0 +1,131 @@
+{
+ "tipo": "cuadro",
+ "titulo": "Tres sangrados que se confunden",
+ "bajada": "Hemorragias de la segunda mitad del embarazo. Pensá primero en tres preguntas: **¿duele?, ¿cómo está el útero?, ¿cómo empezó?**",
+ "clave": {
+  "t": "**En las tres: no hacer tacto vaginal.** Se examina con espéculo.",
+  "f": "p. 81"
+ },
+ "antes": "**Copiá el cuadro vacío en papel y completalo.** Después tocá cada casillero para comparar.",
+ "columnas": [
+  {
+   "t": "Placenta previa",
+   "sub": "Está sobre el orificio cervical interno o cerca"
+  },
+  {
+   "t": "Despren~dimiento",
+   "sub": "Se separa antes de tiempo (DPPNI)"
+  },
+  {
+   "t": "Rotura uterina",
+   "sub": "Se abre la pared del útero"
+  }
+ ],
+ "grupos": [
+  {
+   "t": "Las que más separan",
+   "f": "p. 81",
+   "filas": [
+    {
+     "t": "Dolor",
+     "celdas": [
+      "**No**",
+      "**Sí**",
+      "**Sí**, en la inminencia de rotura"
+     ]
+    },
+    {
+     "t": "Útero",
+     "celdas": [
+      "**Relajado**",
+      "**Hipertónico**, en grados II y III",
+      "**No se palpa**"
+     ]
+    },
+    {
+     "t": "Inicio",
+     "celdas": [
+      "**Insidioso**",
+      "**Brusco**",
+      "**Brusco**"
+     ]
+    },
+    {
+     "t": "Color",
+     "celdas": [
+      "Rojo **rutilante**",
+      "Rojo **oscuro**",
+      "Rojo"
+     ]
+    }
+   ]
+  },
+  {
+   "t": "Las que completan",
+   "f": "p. 81",
+   "filas": [
+    {
+     "t": "Sangrado",
+     "celdas": [
+      "Externo",
+      "Oculto o externo",
+      "Oculto o externo"
+     ]
+    },
+    {
+     "t": "Hipertensión",
+     "celdas": [
+      "No",
+      "**Frecuente**",
+      "No"
+     ]
+    },
+    {
+     "t": "Shock",
+     "celdas": [
+      "Ocasional",
+      "Frecuente en grados II y III",
+      "Frecuente"
+     ]
+    },
+    {
+     "t": "Compromiso fetal",
+     "celdas": [
+      "Infrecuente",
+      "Frecuente; muerte fetal en grado III",
+      "Frecuente"
+     ]
+    }
+   ]
+  }
+ ],
+ "preguntas": [
+  {
+   "t": "Caso inventado. 33 semanas. Sangrado rojo rutilante que empezó de a poco. No le duele y el útero está relajado.",
+   "opciones": [
+    "Placenta previa",
+    "Desprendimiento",
+    "Rotura uterina"
+   ],
+   "correcta": 0,
+   "explica": "Sin dolor, útero relajado e inicio insidioso.",
+   "pista": "Fijate si duele y cómo está el útero.",
+   "f": "p. 81"
+  },
+  {
+   "t": "Caso inventado. 36 semanas, con preeclampsia. Dolor brusco que no cede, sangrado oscuro y escaso, útero duro.",
+   "opciones": [
+    "Placenta previa",
+    "Desprendimiento",
+    "Rotura uterina"
+   ],
+   "correcta": 1,
+   "explica": "Dolor, útero hipertónico e hipertensión. Que sangre poco no descarta gravedad: puede ser oculto.",
+   "pista": "Fijate en la presión y en el tono del útero.",
+   "f": "p. 80 y 81"
+  }
+ ],
+ "fuentes": [
+  "MSPBS, Manual Nacional de Normas de Atención de las Principales Patologías Obstétricas, 2018, capítulo 10"
+ ]
+}
