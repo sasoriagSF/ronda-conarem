@@ -49,11 +49,12 @@ Usá el más simple que alcance. El 3D no es un premio: si se entiende en un cua
 7. Borrá las imágenes temporales que hayas creado. En `Dibujos` queda solo el dibujo.
 
 ## Entregarlo
-Mandá el archivo con dos líneas: qué va a ver y qué pregunta tiene que poder contestar. No repitas el contenido en el chat, porque está tapado para que lo intente.
+1. Si la cuenta de Ronda está conectada en vivo, subí el HTML completo al buzón del teléfono con `ronda_guardar_dibujo` (`titulo`, `tipo`, `codigoTema`, `resumen`, `fuenteExacta`, `html`) para que el estudiante también pueda abrirlo desde Ronda Web (`Tu Tutor con IA → Esquemas de Dibujante`).
+2. Mandá el archivo con dos líneas: qué va a ver y qué pregunta tiene que poder contestar. No repitas el contenido en el chat, porque está tapado para que lo intente.
 
 Después pedile que **te lo explique sin mirar**. Si falla una parte, volvé a esa parte de la lectura. Para seguir con el tema, pasá a `tutor-medico`; para practicarlo otro día, a `generador-refuerzos`.
 
-El dibujo no registra resultados en Ronda. No digas que quedó guardado ahí.
+El dibujo interactivo queda disponible en tu buzón de Ronda para repasar, pero no suma puntos ni registra resultados en tu puntaje.
 
 ## Formato de los datos
 

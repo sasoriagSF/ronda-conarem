@@ -1,7 +1,7 @@
 {
   "name": "ronda-conarem",
   "displayName": "Ronda · CONAREM Coach",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Tu tutor personal para preparar el examen de residencias médicas CONAREM 2027 (Paraguay). Se conecta con tu app Ronda para explicarte lo que fallaste citando tus propios libros y normas del MSPBS en Google Drive, organizar tu estudio diario, enviarte preguntas nuevas de refuerzo directo a tu teléfono y avisarte cambios oficiales del INS.",
   "author": {
     "name": "Sergio Soria Galdona",
