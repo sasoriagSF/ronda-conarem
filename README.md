@@ -27,15 +27,20 @@ Tu equipo de **7 especialistas IA** para preparar el examen de residencias médi
 
 ## Cómo conectarlo (elegí tu IA)
 
-### 1. Google Antigravity *(recomendado — todo en 1 clic)*
-Instalá el paquete completo (conector + los 7 agentes):
-```bash
-agy plugin install https://github.com/sasoriagSF/ronda-conarem
-```
-O simplemente abrí un chat nuevo en [Antigravity](https://antigravity.google) y escribí:
-> *"Instalá el complemento de Ronda CONAREM desde https://github.com/sasoriagSF/ronda-conarem, activalo y guiame paso a paso para conectar mi cuenta con Google y mis PDFs."*
+### 1. Google Antigravity *(recomendado — todo en 1 paquete)*
+Cloná el paquete (trae juntos el conector MCP + los 7 agentes) y reiniciá Antigravity una vez:
+- **Mac / Linux:**
+  ```bash
+  git clone https://github.com/sasoriagSF/ronda-conarem.git ~/.gemini/config/plugins/ronda-conarem
+  ```
+- **Windows (PowerShell):**
+  ```powershell
+  git clone https://github.com/sasoriagSF/ronda-conarem.git "$env:USERPROFILE\.gemini\config\plugins\ronda-conarem"
+  ```
+O sin abrir terminal: abrí un chat nuevo en [Antigravity](https://antigravity.google) y pegá:
+> *"Cloná https://github.com/sasoriagSF/ronda-conarem.git en ~/.gemini/config/plugins/ronda-conarem (en Windows: %USERPROFILE%\.gemini\config\plugins\ronda-conarem), verificá que quede con su mcp_config.json y sus skills, y avisame para reiniciar Antigravity y conectar mi cuenta de Ronda con Google y mi carpeta de PDFs."*
 
-Cuando te pida conectar con Ronda, tocá **Iniciar sesión con Google** y listo (se renueva solo).
+Luego reiniciá Antigravity 1 vez, activá **Google Drive** en el Marketplace si tus libros están en Drive, abrí un chat nuevo y escribí **`¡Hola! Recién instalé Ronda Coach, guiame paso a paso`**. Cuando pida permiso para Ronda, tocá **Iniciar sesión con Google** y listo (se renueva solo).
 
 ### 2. Claude Code y Claude Desktop
 - **Claude Desktop:** *Ajustes → Conectores → Agregar conector personalizado* → pegá `https://ronda-conarem-2027.web.app/mcp` e iniciá sesión con Google.
