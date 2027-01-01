@@ -61,7 +61,7 @@ En la app **Ronda → Tu Tutor con IA**, tocá **Copiar mis fallos para mi IA** 
 
 ## Privacidad y propiedad intelectual
 - Tus PDFs y libros viven únicamente en tu **Google Drive** o tu computadora: nunca se suben a Ronda.
-- Si alguna vez usás la llave privada manual de respaldo, podés anular todas las sesiones y llaves en 1 toque desde **Ronda → Tu Tutor con IA**.
+- La conexión se hace solo con tu cuenta de Google. Podés desconectar todas tus aplicaciones de IA desde **Ronda → Tu Tutor con IA**.
 
 ## Licencia
 [MIT](./LICENSE)

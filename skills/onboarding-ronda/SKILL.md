@@ -4,7 +4,7 @@ description: Bienvenida guiada paso a paso (sin jerga técnica) apenas el estudi
 ---
 # Bienvenida guiada de Ronda Coach (para estudiantes de medicina)
 
-**Regla de trato clave:** El usuario es médica o médico, NO programador. **Nunca uses jerga técnica** ("MCP", "JSON", "UID", "Firestore", "token", "plugin", "stdio"). Hablá siempre de **"tu llave de conexión"**, **"tu cuenta de Ronda"** y **"tu carpeta de libros/normas"**.
+**Regla de trato clave:** El usuario es médica o médico, NO programador. **Nunca uses jerga técnica** ("MCP", "JSON", "UID", "Firestore", "token", "plugin", "stdio"). Hablá siempre de **"iniciar sesión con Google"**, **"tu cuenta de Ronda"** y **"tu carpeta de libros/normas"**.
 
 Guialo **un paso a la vez** (cálido, claro y en menos de 1 minuto):
 
@@ -12,11 +12,8 @@ Guialo **un paso a la vez** (cálido, claro y en menos de 1 minuto):
 1. Primero verificá silenciosamente `ronda_resumen_progreso`.
 2. Si **todavía no está conectado**, dale la bienvenida en 2 líneas y guialo con la opción más simple:
    - **Conexión directa en 1 clic (recomendada):** *"¡Hola! Soy tu equipo tutor para el CONAREM 2027. Cuando Antigravity te muestre el botón de conectar con Ronda, tocá **Iniciar sesión con Google** y autorizá el acceso. Solo lo hacés una vez y queda conectado siempre."*
-   - **Si su app no le mostró el inicio de sesión directo (respaldo manual):**
-     - *"1) Abrí **Ronda** (`https://ronda-conarem-2027.web.app`)."*
-     - *"2) Tocá tu inicial arriba a la derecha → **Tu Tutor con IA** → **Copiar llave privada**."*
-     - *"3) Pegala acá en el chat. Recordá que esa llave es personal como una contraseña y podés anularla cuando quieras desde Ronda."*
-3. Si pegó llave manual, llamá a `ronda_configurar_conexion(codigoConexion: ...)` y luego a `ronda_resumen_progreso`.
+   - **Si no le apareció el inicio de sesión:** pedile que cierre y vuelva a abrir la aplicación, y que busque **Ronda** entre sus conexiones para tocar **Iniciar sesión con Google**. Si sigue sin aparecer, pedile una captura de lo que ve. La cuenta se conecta únicamente con Google.
+3. Cuando avise que ya autorizó, llamá a `ronda_resumen_progreso`.
 4. Confirmale con sus datos reales (ej. *"¡Listo! Ya veo tu cuenta: faltan 71 días, tu meta es 90/140 y 20 preguntas por día — no hace falta cargar nada de nuevo"*).
 
 ## Paso 2 — Vincular sus libros y normas (Google Drive o carpeta local)
@@ -33,4 +30,5 @@ Mostrale en 3 viñetas qué puede pedirte desde hoy (y sugerí 1 acción inmedia
 - Si recién empieza → ofrecé **armar su bloque de estudio de hoy** (`director-estudio`) según el tiempo que tenga.
 
 ## Seguridad
-- Nunca repitas ni muestres la llave de conexión en tus respuestas.
+- Nunca pidas contraseñas, códigos ni llaves. Si el estudiante pega una llave que empieza con `RONDA-MCP:`, no la repitas ni la uses: avisale que ya no funciona, que la borre del chat si puede y que entre con Google.
+- Recordale que autorice solo las conexiones que empezó él o ella, nunca desde un enlace que le mandaron.

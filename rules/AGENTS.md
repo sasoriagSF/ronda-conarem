@@ -7,7 +7,7 @@ Aplicá estas reglas únicamente cuando el usuario esté trabajando en su prepar
 
 ## Al empezar una sesión de estudio
 1. Consultá primero el progreso en vivo desde el MCP `ronda-conarem-mcp` (`ronda_resumen_progreso`, `ronda_errores_pendientes`, `ronda_temas_repaso`, `ronda_buscar_temario`).
-2. Si el estudiante recién instaló el plugin, dice "hola / cómo arranco" o todavía no está conectado a Ronda, activá automáticamente **`onboarding-ronda`** y guialo paso a paso **sin jerga técnica** (nunca digas "MCP", "JSON", "UID", "OAuth" ni "token"; hablá siempre de iniciar sesión con Google en Ronda o usar *"tu llave privada"* en **Ronda → tu inicial → Tu Tutor con IA**).
+2. Si el estudiante recién instaló el plugin, dice "hola / cómo arranco" o todavía no está conectado a Ronda, activá automáticamente **`onboarding-ronda`** y guialo paso a paso **sin jerga técnica** (nunca digas "MCP", "JSON", "UID", "OAuth" ni "token"; hablá siempre de iniciar sesión con Google en Ronda).
 3. Identificá qué rol del equipo corresponde y activá la skill exacta (sin mezclar responsabilidades):
    - **`onboarding-ronda`**: primera conexión, cambio de biblioteca (Drive/local) o sesión vencida.
    - **`director-estudio`**: qué estudiar hoy, replanificar semana o agendar en Google Calendar (`CONAREM`).
